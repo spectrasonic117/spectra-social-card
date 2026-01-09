@@ -16,11 +16,11 @@ const JavaIcon = () => (
 
 const MySQLIcon = () => (
     <svg
-        viewBox="0 0 24 24"
+        viewBox="0 -5 108 108"
         className="w-6 h-6 md:w-7 md:h-7"
         fill="currentColor"
     >
-        <path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.063h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.58 1.073-.12 0-.27-.034-.438-.1v-.587c.085.008.175.013.27.013.393 0 .707-.16.94-.48.28-.385.41-.786.41-1.207 0-.273-.02-.546-.06-.813L6.2 13.133h.898l.815 3.6.76-3.6h.867zm10.694 4.08h-2.875v-5.53h.9v4.727h1.974v.803zm-3.86 0h-.91v-5.53h.91v5.53zm-1.458 0H13.28l-.28-1.29h-1.396l-.267 1.29H10.47l1.38-5.53h1.326l1.986 5.53zm-1.67-2.03l-.48-2.31-.503 2.31h.983zm7.5-2.033c0 .676-.197 1.19-.59 1.54-.393.35-.942.52-1.65.52h-.485v2.003h-.9v-5.53h1.518c.688 0 1.202.162 1.545.49.343.325.514.78.514 1.363l.048-.386zm-.994.106c0-.32-.075-.556-.227-.706-.15-.15-.38-.226-.69-.226h-.479v1.923h.39c.34 0 .593-.085.76-.253.167-.168.25-.418.25-.75l-.004.012z" />
+        <path d="M47.561,0C25.928,0,8.39,6.393,8.39,14.283v11.72c0,7.891,17.538,14.282,39.171,14.282 c21.632,0,39.17-6.392,39.17-14.282v-11.72C86.731,6.393,69.193,0,47.561,0z M47.561,47.115c-20.654,0-37.682-5.832-39.171-13.227c-0.071,0.353,0,19.355,0,19.355 c0,7.892,17.538,14.283,39.171,14.283c21.632,0,39.17-6.393,39.17-14.283c0,0,0.044-19.003-0.026-19.355 C85.214,41.284,68.214,47.115,47.561,47.115z M86.694,61.464c-1.488,7.391-18.479,13.226-39.133,13.226S9.875,68.854,8.386,61.464L8.39,80.82 c0,7.891,17.538,14.282,39.171,14.282c21.632,0,39.17-6.393,39.17-14.282L86.694,61.464 " />
     </svg>
 );
 
@@ -74,7 +74,7 @@ export default function Home() {
     const [isDiscordModalOpen, setIsDiscordModalOpen] = useState(false);
 
     // REEMPLAZA ESTO CON TU USERNAME DE DISCORD
-    const discordUsername = "tu_usuario_discord#0000";
+    const discordUsername = "spectrasonic117";
 
     const socialLinks = [
         {
@@ -84,16 +84,21 @@ export default function Home() {
             color: "hover:text-[#5865F2]",
             isButton: true,
         },
-        { icon: XIcon, href: "#", label: "X", color: "hover:text-white" },
+        {
+            icon: XIcon,
+            href: "https://x.com/spectrasonic117",
+            label: "X",
+            color: "hover:text-white",
+        },
         {
             icon: InstagramIcon,
-            href: "#",
+            href: "https://www.instagram.com/spectrasonic117/",
             label: "Instagram",
             color: "hover:text-[#E4405F]",
         },
         {
             icon: GithubIcon,
-            href: "#",
+            href: "https://github.com/spectrasonic117",
             label: "GitHub",
             color: "hover:text-white",
         },
@@ -124,7 +129,7 @@ export default function Home() {
             <div
                 className="absolute inset-0 bg-cover bg-center bg-no-repeat"
                 style={{
-                    backgroundImage: `url('https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=1920&q=80')`,
+                    backgroundImage: `url('/bg.jpg')`,
                 }}
             />
 
@@ -151,7 +156,7 @@ export default function Home() {
                             <div className="relative">
                                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full overflow-hidden border-4 border-white/30 shadow-xl">
                                     <img
-                                        src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&q=80"
+                                        src="/pf.jpg"
                                         alt="Profile"
                                         className="w-full h-full object-cover"
                                     />
@@ -168,7 +173,7 @@ export default function Home() {
                             transition={{ delay: 0.3, duration: 0.5 }}
                             className="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center mb-3 tracking-tight"
                         >
-                            Tu Nombre
+                            Spectrasonic
                         </motion.h1>
 
                         {/* Tech Stack Icons */}
@@ -205,7 +210,7 @@ export default function Home() {
                             Desarrollador de plugins Java para Minecraft,
                             especializado en crear experiencias únicas, eventos
                             épicos y mecánicas personalizadas que transforman
-                            servidores en mundos inolvidables.
+                            servidores en mundos geniales.
                         </motion.p>
 
                         {/* Portfolio Button */}
@@ -216,7 +221,7 @@ export default function Home() {
                             className="flex justify-center mb-8"
                         >
                             <motion.a
-                                href="#"
+                                href="https://portfolio.spectrasonic.xyz"
                                 whileHover={{ scale: 1.02 }}
                                 whileTap={{ scale: 0.98 }}
                                 className="group flex items-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 rounded-full text-white font-medium text-sm sm:text-base transition-all duration-300 shadow-lg hover:shadow-xl"

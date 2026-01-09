@@ -181,7 +181,7 @@ export default function DiscordModal({ isOpen, onClose, discordUsername }) {
                                         initial={{ opacity: 0, scale: 0.9 }}
                                         animate={{ opacity: 1, scale: 1 }}
                                         exit={{ opacity: 0, scale: 0.9 }}
-                                        className="backdrop-blur-xl bg-gradient-to-br from-emerald-500/20 to-emerald-500/10 border border-emerald-500/30 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center text-center"
+                                        className="backdrop-blur-xl bg-linear-to-br from-emerald-500/20 to-emerald-500/10 border border-emerald-500/30 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center text-center"
                                     >
                                         <motion.div
                                             initial={{ scale: 0 }}
@@ -202,7 +202,7 @@ export default function DiscordModal({ isOpen, onClose, discordUsername }) {
 
                                         <p className="text-white/70 text-sm md:text-base mb-4">
                                             Espero tu mensaje en Discord. ¡Nos
-                                            vemos pronto!
+                                            vemos!
                                         </p>
 
                                         <motion.div
