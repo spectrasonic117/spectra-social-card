@@ -104,8 +104,8 @@ export default function Home() {
         },
         {
             icon: BlogIcon,
-            href: "#",
-            label: "Blog",
+            href: "https://github.com/spectrasonic117/minecraft-optimization-es",
+            label: "Optimización de Minecraft",
             color: "hover:text-emerald-400",
         },
     ];

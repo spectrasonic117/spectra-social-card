@@ -108,7 +108,7 @@ export default function DiscordModal({ isOpen, onClose, discordUsername }) {
                                             }}
                                             className="text-2xl md:text-3xl font-bold text-white text-center mb-4"
                                         >
-                                            ¡Conectémonos!
+                                            ¡Conectémos!
                                         </motion.h2>
 
                                         {/* Description */}
@@ -155,11 +155,10 @@ export default function DiscordModal({ isOpen, onClose, discordUsername }) {
                                             whileHover={{ scale: 1.02 }}
                                             whileTap={{ scale: 0.98 }}
                                             onClick={handleCopy}
-                                            className={`w-full py-3 px-4 rounded-xl font-medium text-base md:text-lg transition-all duration-300 flex items-center justify-center gap-2 ${
-                                                copied
+                                            className={`w-full py-3 px-4 rounded-xl font-medium text-base md:text-lg transition-all duration-300 flex items-center justify-center gap-2 ${copied
                                                     ? "bg-emerald-500/80 text-white shadow-lg shadow-emerald-500/30"
                                                     : "bg-[#5865F2] hover:bg-[#4752C4] text-white shadow-lg shadow-[#5865F2]/30"
-                                            }`}
+                                                }`}
                                         >
                                             {copied ? (
                                                 <>
